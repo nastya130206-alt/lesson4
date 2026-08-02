@@ -42,4 +42,4 @@ class StringUtils:
 
 
 
-    #коммит для Pull Reguest
+#коммит для Reguest

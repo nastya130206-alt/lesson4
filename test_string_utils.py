@@ -93,5 +93,4 @@ def test_delete_symbol_none_raises(utils):
 
 
 
-
-        #коммит для Pull Reguest
+#коммит для Reguest
