@@ -37,3 +37,9 @@ class StringUtils:
         if self.contains(string, symbol):
             return string.replace(symbol, "")
         return string
+
+
+
+
+
+    #коммит для Pull Reguest

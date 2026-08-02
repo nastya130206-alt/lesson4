@@ -87,3 +87,11 @@ def test_delete_symbol_none_raises(utils):
         utils.delete_symbol(None, "a")
     with pytest.raises(AttributeError):
         utils.delete_symbol("abc", None)
+
+
+
+
+
+
+
+        #коммит для Pull Reguest
